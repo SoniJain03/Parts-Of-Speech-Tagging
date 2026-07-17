@@ -1,4 +1,4 @@
-# 🏷️ Part-of-Speech (POS) Tagging using spaCy
+#  Part-of-Speech (POS) Tagging using spaCy
 
 This project demonstrates **Part-of-Speech (POS) Tagging** using the **spaCy** NLP library. The notebook explains how spaCy processes text, tokenizes sentences, assigns grammatical categories (POS tags), and visualizes dependency relationships between words.
 
